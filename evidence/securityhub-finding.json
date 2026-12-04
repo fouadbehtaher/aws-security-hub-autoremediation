@@ -1,0 +1,11 @@
+[
+    {
+        "Id": "evidence-open-ssh-sg-07f987afa891c8f2c",
+        "Title": "Security group allows 0.0.0.0/0 on port 22 (evidence lab)",
+        "Severity": "HIGH",
+        "Workflow": "NEW",
+        "ResourceType": "AwsEc2SecurityGroup",
+        "Resource": "arn:aws:ec2:us-east-1:<ACCOUNT_ID>:security-group/sg-07f987afa891c8f2c",
+        "GeneratorId": "evidence-lab-manual"
+    }
+]

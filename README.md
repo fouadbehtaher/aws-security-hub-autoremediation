@@ -33,3 +33,6 @@ Unit tests use mocked boto3 clients (no AWS needed): rule matching, dry-run, liv
 2. Run with `dry_run=true`, screenshot the Lambda log line "would_revoke".
 3. Run with `dry_run=false`, show the rule removed and the finding resolved.
 See `docs/COST.md` for the estimate.
+
+## Evidence
+Real output from one deployed run (dry-run Lambda log, finding, how the finding was produced): [evidence/README.md](evidence/README.md).

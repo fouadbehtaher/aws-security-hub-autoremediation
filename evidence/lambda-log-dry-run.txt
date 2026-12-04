@@ -1,0 +1,18 @@
+INIT_START Runtime Version: python:3.12.mainlinev2.v86
+Runtime Version ARN: arn:aws:lambda:us-east-1::runtime:9d15a516fef11563a8c452bd8d3fe5a5a120b73013e74783e925235557467534
+START RequestId: <ID> Version: $LATEST
+[INFO]
+2026-12-04T18:26:09.152Z
+66afefa4-cb41-4e2e-b01a-72b7a8ec903e
+
+[INFO]
+2026-12-04T18:26:13.936Z
+66afefa4-cb41-4e2e-b01a-72b7a8ec903e
+{"dry_run": true, "results": [{"action": "would_revoke", "sg": "sg-07f987afa891c8f2c", "rules": [{"IpProtocol": "tcp", "FromPort": 22, "ToPort": 22, "IpRanges": [{"CidrIp": "0.0.0.0/0"}]}]}]}
+END RequestId: <ID>
+REPORT RequestId: <ID>
+Duration: 5017.84 ms
+Billed Duration: 5348 ms
+Memory Size: 128 MB
+Max Memory Used: 113 MB
+Init Duration: 329.82 ms
